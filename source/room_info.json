@@ -1,0 +1,51 @@
+{
+  "Space_01": {
+    "category": "Rooms",
+    "number": 1,
+    "name": "Прихожая и коридор",
+    "design_m2": 6.9,
+    "net_m2": 6.869005721111987
+  },
+  "Space_02": {
+    "category": "Rooms",
+    "number": 2,
+    "name": "Комната",
+    "design_m2": 15.4,
+    "net_m2": 15.379225807387424
+  },
+  "Space_03": {
+    "category": "Rooms",
+    "number": 3,
+    "name": "Комната",
+    "design_m2": 13.5,
+    "net_m2": 13.445944234142477
+  },
+  "Space_04": {
+    "category": "Rooms",
+    "number": 4,
+    "name": "Кухня",
+    "design_m2": 8.7,
+    "net_m2": 8.762036840457847
+  },
+  "Space_05": {
+    "category": "Rooms",
+    "number": 5,
+    "name": "Туалет",
+    "design_m2": 1.4,
+    "net_m2": 1.365
+  },
+  "Space_06": {
+    "category": "Rooms",
+    "number": 6,
+    "name": "Ванная",
+    "design_m2": 3.0,
+    "net_m2": 3.0316418431013052
+  },
+  "Space_07": {
+    "category": "Rooms",
+    "number": 7,
+    "name": "Лоджия",
+    "design_m2": 3.2,
+    "net_m2": 3.212999999999999
+  }
+}

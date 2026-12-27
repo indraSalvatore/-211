@@ -1,0 +1,302 @@
+{
+  "Facade": {
+    "name": "Facade",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.7156935005064807,
+        0.6795424696330938,
+        0.6104955708078648,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Plaster": {
+    "name": "Plaster",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.8879231178819663,
+        0.8549926081242338,
+        0.7912979403326302,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Trim": {
+    "name": "Trim",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.9734452903984125,
+        0.9559733532492861,
+        0.9046611743911496,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Slate": {
+    "name": "Slate",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.1714411007328226,
+        0.20863687014525575,
+        0.20863687014525575,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Bronze": {
+    "name": "Bronze",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.38132601143253014,
+        0.19806931955994886,
+        0.07421356838014963,
+        1.0
+      ],
+      "metallicFactor": 0.62,
+      "roughnessFactor": 0.38
+    }
+  },
+  "Dark": {
+    "name": "Dark",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.03433980680868217,
+        0.04970656598412723,
+        0.0595112381629812,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "OakA": {
+    "name": "OakA",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6938717612919899,
+        0.4620769996544071,
+        0.26635560480286247,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Glazing": {
+    "name": "Glazing",
+    "alphaMode": "BLEND",
+    "doubleSided": true,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.2788942634768104,
+        0.5457244613701866,
+        0.6583748172794485,
+        0.26
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.16
+    }
+  },
+  "Stone": {
+    "name": "Stone",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.5209955732043543,
+        0.4851499400560704,
+        0.4178850708481375,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Soffit": {
+    "name": "Soffit",
+    "alphaMode": "BLEND",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        1.0,
+        0.9911020971138298,
+        0.9734452903984125,
+        0.045
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Zone": {
+    "name": "Zone",
+    "alphaMode": "BLEND",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.17464740365558504,
+        0.33716361504833037,
+        0.3662525955988395,
+        0.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Grout": {
+    "name": "Grout",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.4019777798321958,
+        0.386429433787049,
+        0.3467040563550296,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Sand": {
+    "name": "Sand",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6795424696330938,
+        0.6172065624196511,
+        0.5271151257058131,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "SandA": {
+    "name": "SandA",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.7379104087727308,
+        0.6795424696330938,
+        0.5972017883637634,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Oak": {
+    "name": "Oak",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6104955708078648,
+        0.38132601143253014,
+        0.20507873639031693,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "OakD": {
+    "name": "OakD",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6724431569576875,
+        0.45078578283822346,
+        0.27467731206038465,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "OakB": {
+    "name": "OakB",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6514056374198242,
+        0.4178850708481375,
+        0.22696587351009836,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "OakC": {
+    "name": "OakC",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.7379104087727308,
+        0.5088813208549338,
+        0.31398871337571754,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "Cool": {
+    "name": "Cool",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.5332764040105052,
+        0.6038273388553378,
+        0.5906188409193369,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  },
+  "CoolA": {
+    "name": "CoolA",
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6104955708078648,
+        0.6724431569576875,
+        0.6583748172794485,
+        1.0
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.78
+    }
+  }
+}
