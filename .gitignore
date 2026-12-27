@@ -1,0 +1,14 @@
+# Temporary files and editor backups
+*.tmp
+*.temp
+*.swp
+*~
+*.blend[0-9]*
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
