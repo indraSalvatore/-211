@@ -88,7 +88,7 @@ def check_html():
 
 
 if __name__ == "__main__":
-    a, b = triangles(BASE), triangles(dest)
+    a, b = triangles(BASE / "base_211"), triangles(dest)
     print("GLB differences", [k for k in a if a[k] != b.get(k)])
     assert a == b
     a, b = shapes(BASE), shapes(dest)

@@ -116,7 +116,7 @@ def export_obj(meshes, materials):
 def reference_positions():
     # OBJ rounds decimal coordinates. Keep the original float32 sample at
     # matching vertices so even values on a rounding boundary survive.
-    g, buf = gltf((BASE / "model.glb").read_bytes())
+    g, buf = gltf((BASE / "base_211" / "model.glb").read_bytes())
     for mesh in g["meshes"]:
         attr = mesh["primitives"][0]["attributes"]["POSITION"]
         acc = g["accessors"][attr]
@@ -208,7 +208,7 @@ def export_glb(meshes, materials, original):
 
 
 def viewer(glb, meshes):
-    html = (BASE / "viewer.html").read_text()
+    html = (BASE / "base_211" / "viewer.html").read_text()
     sections = [
         [name, *p["z"], p["xy"]]
         for name, _, info, _, _, parts in meshes

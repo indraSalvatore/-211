@@ -53,7 +53,7 @@ def prisms(vertices, faces):
 
 
 def extract():
-    g, _ = gltf((BASE / "model.glb").read_bytes())
+    g, _ = gltf((BASE / "base_211" / "model.glb").read_bytes())
     extras = {n["name"]: n["extras"] for n in g["nodes"] if "mesh" in n}
     vertices, objects = meshes(BASE / "model.obj")
     layers = {}
